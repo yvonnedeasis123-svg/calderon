@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IAS PROJECT - Simple Encryptor</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <div class="logo">🔐</div>
+        <h1>IAS PROJECT</h1>
+        <p>Simple Encryptor</p>
+    </header>
+
+    <main>
+
+        <div class="intro">
+            <h2>Secure Your Message</h2>
+        </div>
+
+        <div class="input-group">
+            <label for="original">Original Message</label>
+            <textarea id="original"
+                placeholder="Type your message here..."></textarea>
+        </div>
+
+        <div class="buttons">
+            <button class="encrypt" onclick="encryptMessage()">
+                🔒 Encrypt
+            </button>
+
+            <button class="decrypt" onclick="decryptMessage()">
+                🔓 Decrypt
+            </button>
+
+            <button class="clear" onclick="eraseAll()">
+                ✕ Clear All
+            </button>
+        </div>
+
+        <div class="input-group">
+            <label for="encrypted">Encrypted Message</label>
+            <textarea id="encrypted"
+                placeholder="Encrypted message will appear here..."></textarea>
+
+            <button class="copy" onclick="copyText('encrypted')">
+                Copy Encrypted Message
+            </button>
+        </div>
+
+        <div class="input-group">
+            <label for="decrypted">Decrypted Back to Original</label>
+            <textarea id="decrypted"
+                placeholder="Decrypted message will appear here..."
+                readonly></textarea>
+
+            <button class="copy" onclick="copyText('decrypted')">
+                Copy Decrypted Message
+            </button>
+        </div>
+
+        <div id="message"></div>
+
+    </main>
+
+    <footer>
+        <p>ROSANA C. CALDERON</p>
+        <p>BSIT-4A</p>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
